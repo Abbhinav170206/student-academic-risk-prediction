@@ -5,6 +5,22 @@ Predicts, from the first 4 weeks of data, whether a student will Fail or Withdra
     pip install -r requirements.txt
     python src/train.py
 
+## Honest early-warning run
+    python src/train_extended.py    # needs OULAD CSVs in data/oulad/csv
+
+Removes the 5,055 students who had left by day 28 and adds activity, deadline,
+class-rank and course-history features. Test accuracy 72.6% (baseline 55.3%),
+ROC-AUC 0.795, latest cohort 69.4%. The new features added only about 0.2 points
+in cross-validation. Results: `reports/metrics_extended.json`.
+
+Dataset: https://archive.ics.uci.edu/dataset/349
+
+## When to predict
+    python src/compare_cutoffs.py
+
+Cross-validation on training students: week 4 72.6%, week 8 76.8%, week 12 78.9% accuracy.
+Details: `reports/metrics_cutoffs.json`.
+
 ## Layout
 - `data/raw/` original dataset, never modified
 - `src/data.py` loading, row-wise features, grouped splits
@@ -20,7 +36,7 @@ Predicts, from the first 4 weeks of data, whether a student will Fail or Withdra
 - The decision threshold is fixed at 0.5.
 - `final_result` and `id_student` are never features.
 
-## Known limitations
+## Known limitations (of `train.py`)
 - Some students had already withdrawn by day 28. The dataset has no unregistration date,
   so they cannot be removed, and scores are optimistic for a true early-warning use.
   Fix: join `date_unregistration` from OULAD `studentRegistration.csv` and drop those <= 28.
@@ -34,3 +50,7 @@ Predicts, from the first 4 weeks of data, whether a student will Fail or Withdra
 - `experiments_improve.py` picked the threshold on the scores it reported.
 - Dropping rows with missing values removed about 14% of students, mostly inactive ones,
   before training the saved `.pkl` model.
+
+## Remaining caveats of the extended run
+- A score for work submitted by day 28 may not have been marked by day 28.
+- Withdrawn students with no recorded unregistration date are kept.

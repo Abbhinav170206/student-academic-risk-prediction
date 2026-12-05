@@ -1,0 +1,50 @@
+{
+  "dropped_left_by_cutoff": 5055,
+  "rows": 27538,
+  "at_risk_rate": 0.44131745224780305,
+  "ablation_cv": {
+    "original": {
+      "accuracy": 0.723703801646149,
+      "roc_auc": 0.7881177612971644
+    },
+    "activity": {
+      "accuracy": 0.7222659040612421,
+      "roc_auc": 0.789352779628181
+    },
+    "deadlines": {
+      "accuracy": 0.7258062600995602,
+      "roc_auc": 0.7915758284390961
+    },
+    "class_rank": {
+      "accuracy": 0.7248435917780958,
+      "roc_auc": 0.7916497227439
+    },
+    "history": {
+      "accuracy": 0.7260687807753257,
+      "roc_auc": 0.791495960785739
+    }
+  },
+  "selected": "xgboost",
+  "cv_accuracy": 0.7292957009383342,
+  "baseline_test_accuracy": 0.5534579778544201,
+  "test": {
+    "accuracy": 0.7259030677073879,
+    "roc_auc": 0.7945034624173726,
+    "precision": 0.7353815659068385,
+    "recall": 0.6032520325203252,
+    "f1": 0.662795891022778
+  },
+  "share_flagged_by_outcome": {
+    "Pass": 0.20395550061804696,
+    "Withdrawn": 0.590951932139491,
+    "Fail": 0.6125804145818442,
+    "Distinction": 0.06270096463022508
+  },
+  "future_cohort_2014J": {
+    "accuracy": 0.6944444444444444,
+    "roc_auc": 0.7528678956223713,
+    "precision": 0.6177278401997504,
+    "recall": 0.6581537642990157,
+    "f1": 0.637300360638846
+  }
+}

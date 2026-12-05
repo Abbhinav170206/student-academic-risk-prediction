@@ -1,0 +1,50 @@
+{
+  "day_28/enrolled_at_cutoff": {
+    "rows": 22015,
+    "at_risk_rate": 0.44256188962071313,
+    "majority_baseline": 0.5574381103792869,
+    "accuracy": 0.7260504201680672,
+    "roc_auc": 0.7906372304737623,
+    "at_risk_caught": 0.6067946217797393
+  },
+  "day_28/same_students_enrolled_day_84": {
+    "rows": 20567,
+    "at_risk_rate": 0.40331599163708853,
+    "majority_baseline": 0.5966840083629115,
+    "accuracy": 0.7286915933291195,
+    "roc_auc": 0.7833200371644374,
+    "at_risk_caught": 0.5496081977094636
+  },
+  "day_56/enrolled_at_cutoff": {
+    "rows": 21198,
+    "at_risk_rate": 0.4210774601377488,
+    "majority_baseline": 0.5789225398622512,
+    "accuracy": 0.7679026323238042,
+    "roc_auc": 0.8333869287340412,
+    "at_risk_caught": 0.6326462021062066
+  },
+  "day_56/same_students_enrolled_day_84": {
+    "rows": 20567,
+    "at_risk_rate": 0.40331599163708853,
+    "majority_baseline": 0.5966840083629115,
+    "accuracy": 0.7670540185734429,
+    "roc_auc": 0.8289759277945825,
+    "at_risk_caught": 0.6116937914406269
+  },
+  "day_84/enrolled_at_cutoff": {
+    "rows": 20567,
+    "at_risk_rate": 0.40331599163708853,
+    "majority_baseline": 0.5966840083629115,
+    "accuracy": 0.7893713229931444,
+    "roc_auc": 0.8553573737104633,
+    "at_risk_caught": 0.6473779385171791
+  },
+  "day_84/same_students_enrolled_day_84": {
+    "rows": 20567,
+    "at_risk_rate": 0.40331599163708853,
+    "majority_baseline": 0.5966840083629115,
+    "accuracy": 0.7893713229931444,
+    "roc_auc": 0.8553573737104633,
+    "at_risk_caught": 0.6473779385171791
+  }
+}
