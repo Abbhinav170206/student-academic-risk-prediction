@@ -1,0 +1,5 @@
+method,threshold,accuracy,at_risk_caught,precision,roc_auc
+none,0.5,0.7289,0.6152,0.7268,0.7938
+class weight,0.5,0.7229,0.6790,0.6873,0.7935
+SMOTE,0.5,0.7265,0.6448,0.7077,0.7931
+none,0.4,0.7148,0.7293,0.6589,0.7938

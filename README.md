@@ -21,6 +21,21 @@ Dataset: https://archive.ics.uci.edu/dataset/349
 Cross-validation on training students: week 4 72.6%, week 8 76.8%, week 12 78.9% accuracy.
 Details: `reports/metrics_cutoffs.json`.
 
+## Main model: week 8
+    python src/train_week8.py
+
+Results: `reports/metrics_week8.json`. The week-4 scripts above are kept for comparison.
+
+## Input data
+    python src/build_dataset.py
+
+Rebuilds the supplied dataset from the raw OULAD tables in `data/oulad/csv` and checks it:
+all 37 non-key columns match, so retraining week 8 on the rebuilt file gives the same metrics.
+What the columns really mean:
+- activity: days 0 to 28 inclusive
+- assessments: submitted days 0 to 28, deadline by day 28, with a score
+- `vle_avg_clicks_per_active_day` is the mean clicks per log row, not per active day
+
 ## Layout
 - `data/raw/` original dataset, never modified
 - `src/data.py` loading, row-wise features, grouped splits

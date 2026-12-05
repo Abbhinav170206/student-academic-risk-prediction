@@ -1,0 +1,26 @@
+{
+  "rows_total": 32593,
+  "rows_left_by_day_56": 6071,
+  "rows_used": 26522,
+  "rows_train": 21198,
+  "rows_test": 5324,
+  "students_used": 24113,
+  "features": 70,
+  "selected": "xgboost",
+  "cv_accuracy": 0.7681308550931844,
+  "baseline_test_accuracy": 0.5847107438016529,
+  "test": {
+    "accuracy": 0.7751690458302029,
+    "roc_auc": 0.8402789370613277,
+    "precision": 0.7731681034482759,
+    "recall": 0.6490275893260968,
+    "f1": 0.7056798623063684
+  },
+  "future_cohort_2014J": {
+    "accuracy": 0.7387093141119495,
+    "roc_auc": 0.8047972582413894,
+    "precision": 0.667070952092177,
+    "recall": 0.6428988895382817,
+    "f1": 0.6547619047619048
+  }
+}

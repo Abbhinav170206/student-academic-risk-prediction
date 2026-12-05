@@ -1,0 +1,45 @@
+{
+  "current_params": {
+    "n_estimators": 600,
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "min_child_weight": 5,
+    "reg_lambda": 5
+  },
+  "current": {
+    "train_accuracy": 0.8367768428625411,
+    "cv_accuracy": 0.7681308550931844,
+    "cv_std": 0.0051617520199096125,
+    "train_auc": 0.9219194438037072,
+    "cv_auc": 0.8349290040125874
+  },
+  "depth_3": {
+    "train_accuracy": 0.781017415251628,
+    "cv_accuracy": 0.7670028935254994,
+    "cv_std": 0.005345947581748601,
+    "train_auc": 0.8539972683632062,
+    "cv_auc": 0.8332061204933778
+  },
+  "depth_2": {
+    "train_accuracy": 0.7695545354782726,
+    "cv_accuracy": 0.7612581105860551,
+    "cv_std": 0.005110342503436679,
+    "train_auc": 0.8378898550649458,
+    "cv_auc": 0.8279307505422405
+  },
+  "strong_regularisation": {
+    "train_accuracy": 0.7787650813875484,
+    "cv_accuracy": 0.7648835965680766,
+    "cv_std": 0.005847682068590609,
+    "train_auc": 0.8498919554194657,
+    "cv_auc": 0.832455450141309
+  },
+  "saved_model_train": {
+    "accuracy": 0.8289933012548354,
+    "roc_auc": 0.9134499627678953
+  },
+  "saved_model_test": {
+    "accuracy": 0.7751690458302029,
+    "roc_auc": 0.8402789370613277
+  }
+}
