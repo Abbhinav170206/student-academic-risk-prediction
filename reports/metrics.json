@@ -1,0 +1,83 @@
+{
+  "selected": "hist_gb",
+  "cv": {
+    "logistic": {
+      "cv_accuracy": 0.752803183705988,
+      "cv_std": 0.005096380648809347,
+      "cv_roc_auc": 0.8334025075497348,
+      "overfit_gap": 0.002301041921581981,
+      "params": {
+        "model__C": 0.1
+      }
+    },
+    "random_forest": {
+      "cv_accuracy": 0.7586915185568995,
+      "cv_std": 0.002244847984052371,
+      "cv_roc_auc": 0.8396829593747531,
+      "overfit_gap": 0.17516944250986966,
+      "params": {
+        "model__min_samples_leaf": 2,
+        "model__max_features": "sqrt",
+        "model__max_depth": 16
+      }
+    },
+    "xgboost": {
+      "cv_accuracy": 0.7621432200046708,
+      "cv_std": 0.0029172673602285175,
+      "cv_roc_auc": 0.8438876384898808,
+      "overfit_gap": 0.04319312441170953,
+      "params": {
+        "model__reg_lambda": 5,
+        "model__n_estimators": 600,
+        "model__min_child_weight": 1,
+        "model__max_depth": 4,
+        "model__learning_rate": 0.05,
+        "model__colsample_bytree": 0.4
+      }
+    },
+    "hist_gb": {
+      "cv_accuracy": 0.7623723010302894,
+      "cv_std": 0.0036647005836083044,
+      "cv_roc_auc": 0.8433647817241052,
+      "overfit_gap": 0.03555965753959922,
+      "params": {
+        "model__min_samples_leaf": 20,
+        "model__max_leaf_nodes": 15,
+        "model__max_iter": 800,
+        "model__learning_rate": 0.02,
+        "model__l2_regularization": 1
+      }
+    }
+  },
+  "baseline_test_accuracy": 0.5202650639543843,
+  "test": {
+    "accuracy": 0.7617506549545384,
+    "roc_auc": 0.8443122062654242,
+    "precision": 0.8,
+    "recall": 0.7227488151658767,
+    "f1": 0.7594148770619359
+  },
+  "confusion_matrix": [
+    [
+      2503,
+      610
+    ],
+    [
+      936,
+      2440
+    ]
+  ],
+  "share_flagged_at_risk_by_outcome": {
+    "Pass": 0.22881018702745723,
+    "Withdrawn": 0.7950025497195309,
+    "Fail": 0.6226148409893993,
+    "Distinction": 0.058333333333333334
+  },
+  "future_cohort_2014J": {
+    "accuracy": 0.7409413854351687,
+    "roc_auc": 0.8200947447736634,
+    "precision": 0.773502653525398,
+    "recall": 0.7032569360675512,
+    "f1": 0.7367090892679845
+  }
+}
