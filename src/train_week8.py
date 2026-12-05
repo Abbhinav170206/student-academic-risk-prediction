@@ -1,4 +1,4 @@
-"""Main model: predict at week 8 (day 56) for students still enrolled then."""
+"""Main model: predict at week 8 (day 56) for students still enrolled then, without background."""
 import json
 
 import joblib
@@ -6,12 +6,10 @@ from sklearn.dummy import DummyClassifier
 from sklearn.model_selection import cross_validate
 from xgboost import XGBClassifier
 
-import features as F
-from compare_cutoffs import build
-from data import ROOT, folds, load
+from data import ROOT, folds
 from train import metrics, pipeline
+from week8 import load_week8
 
-F.CUTOFF = 56
 # Depth 3 chosen by cross-validation (check_overfit.py): far smaller train-validation gap
 # than the depth 6 search winner, for about the same validation accuracy.
 PARAMS = dict(n_estimators=600, max_depth=3, learning_rate=0.02, min_child_weight=5,
@@ -19,16 +17,8 @@ PARAMS = dict(n_estimators=600, max_depth=3, learning_rate=0.02, min_child_weigh
 
 
 def main():
-    X, y, ids, _ = load()
-    total = len(X)
-    # Same test students as train.py (train_extended.py splits differently).
-    _, test = next(folds().split(X, y, ids))
-    test_students = set(ids.iloc[test])
-    rows = X[["code_module", "code_presentation"]].astype(str).assign(id_student=ids)
-    keep = F.eligible(rows)
-    X, y, ids, rows = (o[keep].reset_index(drop=True) for o in (X, y, ids, rows))
-    X = build(X, rows)
-    te = ids.isin(test_students).to_numpy()
+    X, y, ids, te, _ = load_week8()
+    total = X.attrs["rows_total"]
     tr = ~te
 
     model = pipeline(XGBClassifier(**PARAMS))

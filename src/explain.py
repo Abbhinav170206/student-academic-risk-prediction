@@ -1,6 +1,5 @@
 """SHAP importance for the saved model, and the effect of class weighting (training data only)."""
 import joblib
-import numpy as np
 import pandas as pd
 import xgboost as xgb
 from sklearn.base import clone

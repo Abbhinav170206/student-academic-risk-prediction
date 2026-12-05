@@ -24,7 +24,9 @@ Details: `reports/metrics_cutoffs.json`.
 ## Main model: week 8
     python src/train_week8.py
 
-Results: `reports/metrics_week8.json`. The week-4 scripts above are kept for comparison.
+Results: `reports/metrics_week8.json`. Gender, region, education, deprivation band, age band
+and disability are not inputs. Use threshold 0.4 on the predicted probability
+(`src/choose_threshold.py`); group error rates are in `src/fairness.py`. The week-4 scripts above are kept for comparison.
 
 ## Input data
     python src/build_dataset.py

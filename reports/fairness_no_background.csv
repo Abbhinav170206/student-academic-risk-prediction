@@ -1,0 +1,13 @@
+,with background,without background
+accuracy,0.7586093027644117,0.7542220964241909
+roc_auc,0.8330009322997931,0.8283270588448377
+at_risk_caught,0.7251848532377325,0.7161102397490478
+wrongly_flagged,0.21707953063885269,0.2180573663624511
+deprivation 0-10% vs 90-100%: wrongly flagged,0.325 / 0.144,0.276 / 0.164
+deprivation 0-10% vs 90-100%: caught,0.792 / 0.676,0.746 / 0.705
+below A level vs HE: wrongly flagged,0.304 / 0.152,0.232 / 0.183
+below A level vs HE: caught,0.784 / 0.670,0.725 / 0.700
+disabled vs not: wrongly flagged,0.292 / 0.211,0.260 / 0.214
+disabled vs not: caught,0.776 / 0.719,0.742 / 0.713
+women vs men: wrongly flagged,0.221 / 0.214,0.217 / 0.219
+women vs men: caught,0.690 / 0.753,0.674 / 0.749

@@ -6,22 +6,12 @@ from sklearn.base import clone
 from sklearn.metrics import accuracy_score, roc_auc_score
 from sklearn.model_selection import cross_validate
 
-import features as F
-from compare_cutoffs import build
-from data import ROOT, folds, load
-
-F.CUTOFF = 56
+from data import ROOT, folds
+from week8 import load_week8
 
 
 def main():
-    X, y, ids, _ = load()
-    _, test = next(folds().split(X, y, ids))
-    test_students = set(ids.iloc[test])
-    rows = X[["code_module", "code_presentation"]].astype(str).assign(id_student=ids)
-    keep = F.eligible(rows)
-    X, y, ids, rows = (o[keep].reset_index(drop=True) for o in (X, y, ids, rows))
-    X = build(X, rows)
-    te = ids.isin(test_students).to_numpy()
+    X, y, ids, te, _ = load_week8()
     tr = ~te
     saved = joblib.load(ROOT / "models" / "model_week8.joblib")  # written by train_week8.py
     variants = {

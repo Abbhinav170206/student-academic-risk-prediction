@@ -1,0 +1,37 @@
+attribute,group,students,actually_at_risk,at_risk_caught,wrongly_flagged,flags_correct,accuracy
+gender,F,9612,0.406,0.674,0.217,0.68,0.739
+gender,M,11586,0.434,0.749,0.219,0.724,0.767
+disability,N,19199,0.412,0.713,0.214,0.7,0.756
+disability,Y,1999,0.509,0.742,0.26,0.748,0.741
+age_band,0-35,14810,0.442,0.731,0.235,0.711,0.75
+age_band,35-55,6237,0.375,0.675,0.183,0.688,0.764
+age_band,55<=,151,0.305,0.674,0.171,0.633,0.781
+highest_education,A Level or Equivalent,9364,0.374,0.713,0.221,0.658,0.754
+highest_education,HE Qualification,3207,0.342,0.7,0.183,0.666,0.777
+highest_education,Lower Than A Level,8217,0.506,0.725,0.232,0.761,0.746
+highest_education,No Formal quals,194,0.567,0.682,0.274,0.765,0.701
+highest_education,Post Graduate Qualification,216,0.278,0.65,0.167,0.6,0.782
+imd_band,0-10%,2053,0.535,0.746,0.276,0.756,0.736
+imd_band,10-20,2202,0.505,0.725,0.252,0.747,0.737
+imd_band,20-30%,2294,0.481,0.723,0.234,0.741,0.745
+imd_band,30-40%,2298,0.439,0.729,0.245,0.699,0.744
+imd_band,40-50%,2128,0.414,0.725,0.213,0.706,0.761
+imd_band,50-60%,2053,0.415,0.702,0.216,0.698,0.75
+imd_band,60-70%,1938,0.375,0.697,0.203,0.673,0.76
+imd_band,70-80%,1914,0.389,0.688,0.2,0.686,0.757
+imd_band,80-90%,1811,0.351,0.712,0.192,0.667,0.774
+imd_band,90-100%,1731,0.325,0.705,0.164,0.673,0.793
+imd_band,?,776,0.263,0.642,0.21,0.522,0.751
+region,East Anglian Region,2155,0.399,0.688,0.232,0.663,0.736
+region,East Midlands Region,1492,0.425,0.685,0.207,0.709,0.747
+region,Ireland,831,0.385,0.659,0.204,0.67,0.744
+region,London Region,1996,0.455,0.756,0.277,0.695,0.738
+region,North Region,1178,0.378,0.706,0.22,0.661,0.752
+region,North Western Region,1761,0.476,0.745,0.22,0.755,0.763
+region,Scotland,2461,0.449,0.726,0.207,0.741,0.763
+region,South East Region,1358,0.359,0.709,0.192,0.674,0.772
+region,South Region,2012,0.354,0.712,0.209,0.651,0.763
+region,South West Region,1607,0.4,0.727,0.205,0.702,0.768
+region,Wales,1465,0.483,0.736,0.197,0.778,0.771
+region,West Midlands Region,1600,0.441,0.678,0.238,0.692,0.725
+region,Yorkshire Region,1282,0.435,0.729,0.204,0.733,0.767
